@@ -18,3 +18,16 @@
 			rgb(139 92 246) 100%);
 }
 
+
+/* Pinned to the large viewport height so the stripes don't stretch or shift
+   when mobile browsers show or hide their address bar while scrolling. */
+.rainbow-fixed {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: 100vh;
+	height: 100lvh;
+	z-index: -10;
+	pointer-events: none;
+}

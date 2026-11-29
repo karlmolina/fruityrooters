@@ -1,9 +1,7 @@
 import { html } from 'htl'
 
 const background = () => {
-  return html`<div
-    class="rainbow fixed bottom-0 left-0 right-0 top-[-99px] -z-10 flex"
-  />`
+  return html`<div class="rainbow rainbow-fixed"></div>`
 }
 
 const page = (children: HTMLElement) => {
